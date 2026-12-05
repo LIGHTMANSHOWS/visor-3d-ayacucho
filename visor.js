@@ -3,7 +3,7 @@ import {buildStage as suitStage} from './stage.js';
 import {buildStage as flagStage} from './p-stage.js';
 import {createDancers} from './dancers.js';
 import {trajes} from './trajes.js';
-import {flags} from './flags.js';
+import {flags} from './flags-v2.js';
 const $=id=>document.getElementById(id),v=$('media'),el=$('scene'),box=$('viewer'),seek=$('seek'),status=$('message');
 const ldp=new URLSearchParams(location.search).get('show')!=='pincelada',name=ldp?'Tijeras versus Breaking':'Pincelada · Ayacucho',key=ldp?'tijeras':'pincelada',duration=ldp?638.05:567.5;
 $('title').textContent=name;document.title='LIGHTMAN · '+name+' en 3D';document.querySelector('a[data-kind='+key+']').setAttribute('aria-current','true');const fmt=t=>Math.floor(t/60)+':'+Math.floor(t%60).toString().padStart(2,'0');$('total').textContent=fmt(duration);seek.max=duration;
